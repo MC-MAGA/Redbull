@@ -37,6 +37,9 @@
     "nuxt-property-decorator": "^2.7.2",
     "ts-node": "^8.10.2"
   },
+  "resolutions": {
+    "**/@mapbox/node-pre-gyp/tar": "8.1.5"
+  },
   "devDependencies": {
     "@babel/helper-call-delegate": "^7.10.4",
     "@babel/plugin-transform-runtime": "^7.10.4",
